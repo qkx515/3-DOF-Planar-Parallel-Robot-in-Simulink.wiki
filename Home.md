@@ -15,7 +15,7 @@ I also tested its straightness via Curve Fitting Tool. As you can see, the R-squ
 ![](https://github.com/qkx515/3-DOF-Planar-Parallel-Robot-in-Simulink/blob/master/Image_009.jpg)
 
 ```
-Function solving inverse kinematics 
+# script solving inverse kinematics 
 len1 = .35;
 len2 = .35;
 len3 = .35;
