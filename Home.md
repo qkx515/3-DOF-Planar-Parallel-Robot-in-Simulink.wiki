@@ -1,18 +1,18 @@
 ## 1. Model display
  This robot is made of 2-DOF Planar Parallel Robot with 1-DOF pencil on the vertical plane. The goal is to control 2 motors to drive the pencil go along a straight line, and another motor to make pencil up and down.  My Simulink model consists of 6 modules(see picture below).
 
-![Simulink_Simscape](https://github.com/qkx515/3-DOF-Planar-Parallel-Robot-in-Simulink/blob/master/Matlab_simscape-1.png)
+![Simulink_Simscape](https://github.com/qkx515/3-DOF-Planar-Parallel-Robot-in-Simulink/blob/master/imgs/Matlab_simscape-1.png)
 
 ## 2.  Trajectory display
 The pencil goes along a straight line from (0, 0.3, 0.05) to (0.3, 0.5, -0.05) in 5 seconds
 
-![](https://github.com/qkx515/3-DOF-Planar-Parallel-Robot-in-Simulink/blob/master/Image_006.png)
-![](https://github.com/qkx515/3-DOF-Planar-Parallel-Robot-in-Simulink/blob/master/Image_007.png)
+![](https://github.com/qkx515/3-DOF-Planar-Parallel-Robot-in-Simulink/blob/master/imgs/Image_006.png)
+![](https://github.com/qkx515/3-DOF-Planar-Parallel-Robot-in-Simulink/blob/master/imgs/Image_007.png)
 
 I also tested its straightness via Curve Fitting Tool. As you can see, the R-square is 1, which means that the trajectory is perfectly straight.fit
 
-![](https://github.com/qkx515/3-DOF-Planar-Parallel-Robot-in-Simulink/blob/master/Image_008.jpg)
-![](https://github.com/qkx515/3-DOF-Planar-Parallel-Robot-in-Simulink/blob/master/Image_009.jpg)
+![](https://github.com/qkx515/3-DOF-Planar-Parallel-Robot-in-Simulink/blob/master/imgs/Image_008.jpg)
+![](https://github.com/qkx515/3-DOF-Planar-Parallel-Robot-in-Simulink/blob/master/imgs/Image_009.jpg)
 
 ```
 # script solving inverse kinematics 
